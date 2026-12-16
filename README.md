@@ -1,4 +1,4 @@
-# Machine Learning Laboratory Examination — Roll Number `26201329`
+# Machine Learning Laboratory Examination — Roll Number `26901329`
 
 **Institution:** Dr. B. R. Ambedkar National Institute of Technology (NIT) Jalandhar  
 **Program:** M.Tech Artificial Intelligence (2026 Batch)
@@ -9,7 +9,7 @@
 
 ```text
 your-repo-name/
-└── 26201329/
+└── 26901329/
     ├── easy.ipynb
     ├── moderate.ipynb
     ├── hard.ipynb
@@ -27,7 +27,7 @@ your-repo-name/
 | **Q1. Easy** (`easy.ipynb`) | 20 | 45 min | DS07 — Breast Cancer Wisconsin (Diagnostic) | Fit scaled KNN (`k=5`) for diagnosis using all mean features; report accuracy and malignant-class F1. |
 | **Q2. Moderate** (`moderate.ipynb`) | 35 | 75 min | DS01 — Medical Cost Personal | Fit a CART regression tree for charges; compare depths 2, 4, and 6 and OLS; add the `BMI × smoker` feature and report the effect. |
 | **Q3. Hard** (`hard.ipynb`) | 45 | 100 min | DS04 — Housing Prices | Compare KNN regression and CART regression for price using all predictors plus `area per bedroom`; tune `k` and depth by 3-fold CV and report holdout errors by furnishing status. |
-| **Submission** | — | 20 min | — | Submit executed notebooks, `README.md`, and `requirements.txt` inside folder `26201329/`. |
+| **Submission** | — | 20 min | — | Submit executed notebooks, `README.md`, and `requirements.txt` inside folder `26901329/`. |
 
 ---
 
