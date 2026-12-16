@@ -19,22 +19,6 @@ your-repo-name/
 
 ---
 
-## Exam Rules, Anti-Leakage Protocol & Data Choices
-
-Every notebook follows a reproducible **80:20 train/test split** (`random_state=42`) and strict anti-leakage rules:
-
-* **Allowed Stack:** Python with NumPy, Pandas, Matplotlib, Seaborn, and Scikit-learn (`sklearn` used for supporting utilities/benchmarking alongside NumPy/Python implementations).
-* **Train/Test Split & Leakage Prevention:**
-  * Use an **80:20 train/test split** with `random_state=42` (stratifying classification when feasible; non-stratified initial split for continuous regression targets).
-  * Fit all data-dependent steps—imputation, encoding, scaling, PCA, feature engineering/transformations, and cross-validation hyperparameter tuning—strictly on the training partition or inside CV folds.
-  * Never use the test set for model selection, threshold fitting, or tuning, and evaluate models on the same test partition for fair comparison.
-* **Duplicates, Identifiers, Missing/Invalid Values & Outliers:**
-  * Check for duplicates and identifier columns before splitting; remove confirmed duplicate records and non-predictive IDs and document every decision.
-  * Handle missing values, invalid values, and zero denominators safely with explicit justification.
-  * Retain genuine domain or risk outliers when they represent real-world signal rather than corrupted entries.
-* **Dataset Policy:** Do not upload restricted dataset files to GitHub; document dataset links and retrieval instructions instead.
-
----
 
 ## Pacing & Question Overview
 
@@ -127,7 +111,10 @@ Raw/restricted datasets are not uploaded to this repository. Download them from 
   ```bash
   kaggle datasets download -d mirichoi0218/insurance -p ./data --unzip
   ```
-* **Q3 (DS04 — Housing Prices):** Retrieve the assigned Housing Prices dataset from Kaggle and place the CSV locally (updating the file path in `hard.ipynb` if placed in a subdirectory).
+* **Q3 (DS04 — Housing Prices):** `https://www.kaggle.com/datasets/yasserh/housing-prices-dataset`
+  ```bash
+  kaggle datasets download -d yasserh/housing-prices-dataset -p ./data --unzip
+  ```
 
 ---
 
@@ -137,7 +124,7 @@ Raw/restricted datasets are not uploaded to this repository. Download them from 
    ```bash
    pip install -r requirements.txt
    ```
-2. Launch Jupyter and execute `easy.ipynb`, `moderate.ipynb`, and `hard.ipynb` with all outputs, charts, and metrics saved:
+2. Launch Jupyter and execute `easy.ipynb`, `moderate.ipynb`, and `hard.ipynb` so all outputs, charts, and metrics remain saved:
    ```bash
    jupyter lab
    ```
