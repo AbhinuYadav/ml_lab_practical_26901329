@@ -1,4 +1,4 @@
-# Machine Learning Laboratory Examination — Roll Number `26201329`
+# Machine Learning Laboratory Examination — Roll Number `26901329`
 
 **Institution:** Dr. B. R. Ambedkar National Institute of Technology (NIT) Jalandhar  
 **Program:** M.Tech Artificial Intelligence (2026 Batch)
